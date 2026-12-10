@@ -1,6 +1,6 @@
 {
   "semana": "23/11",
-  "ultima_actualizacion": "2026-12-09 19:21 Lima",
+  "ultima_actualizacion": "2026-12-09 23:30 Lima",
   "ultima_nota_profe": "[Error API: HTTP Error 402: Payment Required]",
   "riesgos_volatilidad": [
     {
@@ -80,7 +80,7 @@
     {
       "id": "MPD",
       "nombre": "MPD",
-      "valor": "$5.674",
+      "valor": "$5.626",
       "flecha": "↑",
       "color": "rojo"
     },
@@ -94,7 +94,7 @@
     {
       "id": "Crudo",
       "nombre": "Crudo",
-      "valor": "$82.27",
+      "valor": "$81.93",
       "flecha": "↓",
       "color": "amarillo"
     },
