@@ -1,6 +1,6 @@
 {
   "semana": "23/11",
-  "ultima_actualizacion": "2026-12-12 05:05 Lima",
+  "ultima_actualizacion": "2026-12-14 09:50 Lima",
   "ultima_nota_profe": "[Error API: HTTP Error 402: Payment Required]",
   "riesgos_volatilidad": [
     {
@@ -80,7 +80,7 @@
     {
       "id": "MPD",
       "nombre": "MPD",
-      "valor": "$5.464",
+      "valor": "$5.366",
       "flecha": "↓",
       "color": "rojo"
     },
@@ -94,14 +94,14 @@
     {
       "id": "Crudo",
       "nombre": "Crudo",
-      "valor": "$77.2",
-      "flecha": "↓",
+      "valor": "$78.24",
+      "flecha": "↑",
       "color": "amarillo"
     },
     {
       "id": "VIX",
       "nombre": "VIX",
-      "valor": "23.25",
+      "valor": "22.77",
       "flecha": "↓",
       "color": "amarillo"
     }
