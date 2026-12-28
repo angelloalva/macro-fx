@@ -1,7 +1,7 @@
 {
   "semana": "23/11",
-  "ultima_actualizacion": "2026-12-25 18:24 Lima",
-  "ultima_nota_profe": "[Error API: HTTP Error 402: Payment Required]",
+  "ultima_actualizacion": "2026-12-28 02:19 Lima",
+  "ultima_nota_profe": "[Error API: HTTP Error 404: Not Found]",
   "riesgos_volatilidad": [
     {
       "divisa": "NZD",
@@ -80,8 +80,8 @@
     {
       "id": "MPD",
       "nombre": "MPD",
-      "valor": "$5.513",
-      "flecha": "↑",
+      "valor": "$5.469",
+      "flecha": "↓",
       "color": "rojo"
     },
     {
@@ -94,8 +94,8 @@
     {
       "id": "Crudo",
       "nombre": "Crudo",
-      "valor": "$80.93",
-      "flecha": "↓",
+      "valor": "$81.35",
+      "flecha": "↑",
       "color": "amarillo"
     },
     {
