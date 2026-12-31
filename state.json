@@ -1,6 +1,6 @@
 {
   "semana": "23/11",
-  "ultima_actualizacion": "2026-12-30 16:17 Lima",
+  "ultima_actualizacion": "2026-12-30 19:25 Lima",
   "ultima_nota_profe": "[Error API: HTTP Error 404: Not Found]",
   "riesgos_volatilidad": [
     {
@@ -80,7 +80,7 @@
     {
       "id": "MPD",
       "nombre": "MPD",
-      "valor": "$5.482",
+      "valor": "$5.506",
       "flecha": "↑",
       "color": "rojo"
     },
@@ -94,14 +94,14 @@
     {
       "id": "Crudo",
       "nombre": "Crudo",
-      "valor": "$77.07",
+      "valor": "$77.24",
       "flecha": "↓",
       "color": "amarillo"
     },
     {
       "id": "VIX",
       "nombre": "VIX",
-      "valor": "16.87",
+      "valor": "16.82",
       "flecha": "↑",
       "color": "amarillo"
     }
